@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.streamlit/
+.env
+venv/
+.ipynb_checkpoints/
+*.md
+!README.md
+!walkthrough.md
+!implementation_plan.md
+!task.md
